@@ -61,7 +61,7 @@
   <g transform="translate(228, 92)">
     <text x="0" y="0" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="2" fill="#726C62">TOTAL CONTRIBUTIONS</text>
     <text x="0" y="38" text-anchor="middle" font-family="Georgia, 'Times New Roman', Didot, 'Bodoni MT', serif" font-size="38" font-weight="400" fill="#191817">717</text>
-    <text x="0" y="60" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#46423B">NOV 30, 2025 — NOV 30, 2026</text>
+    <text x="0" y="60" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#46423B">NOV 30, 2025 — DEC 01, 2026</text>
   </g>
 
   <!-- Column 2: Current Streak (Center Hero) -->
@@ -451,5 +451,6 @@
     <rect x="1098.6" y="267.0" width="10" height="10" rx="2" fill="#867F73"/>
     <rect x="1119.2" y="186.0" width="10" height="10" rx="2" fill="#4E4A43"/>
     <rect x="1119.2" y="199.5" width="10" height="10" rx="2" fill="#B8B1A4"/>
+    <rect x="1119.2" y="213.0" width="10" height="10" rx="2" fill="#ECE7DC"/>
   </g>
 </svg>
